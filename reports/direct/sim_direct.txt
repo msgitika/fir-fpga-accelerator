@@ -1,0 +1,11 @@
+tb23.sv:22: $finish called at 410000 (1ps)
+tb23.sv:22: $finish called at 25300000 (1ps)
+tb23.sv:22: $finish called at 6000000 (1ps)
+tb23.sv:22: $finish called at 6000000 (1ps)
+impulse: samples=31 mismatches=0
+   output at centre tap: 10215
+random: samples=2000 mismatches=0
+1 kHz tone: samples=480 mismatches=0
+   input peak 10000, output peak after settling: 9981
+12 kHz tone: samples=480 mismatches=0
+   input peak 10000, output peak after settling: 47
